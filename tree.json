@@ -1,0 +1,21 @@
+{
+  "question": "Is it an animal?",
+  "yes": {
+    "guess": "Is it a cat?"
+  },
+  "no": {
+    "question": "Is it man-made?",
+    "yes": {
+      "question": "Is it an event?",
+      "yes": {
+        "guess": "Is it concert?"
+      },
+      "no": {
+        "guess": "Is it wall?"
+      }
+    },
+    "no": {
+      "guess": "Is it a rock?"
+    }
+  }
+}
